@@ -18,5 +18,5 @@ Welcome to the Escape Game Walkthrough.
 1. Put the statue on the table;
 ![Escape game statue on the table](http://cv.remedio.eu/escape/9.png?)
 1. Go back to the frist room and go through the last door;
-![Escape game last door open](http://cv.remedio.eu/escape/10.png?1)
+![Escape game last door open](http://cv.remedio.eu/escape/10.png?2)
 1. Congratulations! You Have Completed The Game!
